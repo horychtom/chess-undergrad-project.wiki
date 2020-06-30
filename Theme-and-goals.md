@@ -12,5 +12,5 @@ Implementation of desktop chess game with:
 *  multithreading (chess clock)
 *  save and load game
 *  custom placement
-*  saving,loading and going through games in *PGN* format
+*  multiplayer networking game working on localhost only
 *  to have fun while developing the game!
